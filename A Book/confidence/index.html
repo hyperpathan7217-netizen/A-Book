@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="confidence/scrit.js">
+<title>Inkspire Publishing</title>
+</head>
+
+<body>
+
+<!-- 1. HEADER -->
+<header>
+    <h1>Inkspire Publishing</h1>
+    <p>Where Stories Begin</p>
+</header>
+
+<!-- 2. NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a href="#authors">Authors</a>
+    <a href="#upload">Upload Book</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- 3. HERO SECTION -->
+<section class="hero" id="home">
+    <h2>Discover Powerful Stories</h2>
+    <p>We publish books that inspire, educate, and entertain.</p>
+</section>
+
+<!-- 4. ABOUT SECTION -->
+<section>
+    <div class="container">
+        <h2>About Us</h2>
+        <p> Inkspire Publishing is committed to helping authors bring their stories to life with professional publishing services.</p>
+    </div>
+</section>
+
+<!-- 5. FEATURED BOOKS -->
+<section id="books">
+    <div class="container">
+        <h2>Featured Books</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>The Silent Forest</h3>
+                <p>By A. Khan</p>
+            </div>
+            <div class="card">
+                <h3>Echoes of Time</h3>
+                <p>By A. Khan</p>
+            </div>
+            <div class="card">
+                <h3>Beyond the Horizon</h3>
+                <p>By M. Khan</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. AUTHORS SECTION -->
+<section id="authors">
+    <div class="container">
+        <h2>Our Authors</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>I. Khan</h3>
+                <p>Fiction Writer</p>
+            </div>
+            <div class="card">
+                <h3>A.Khan</h3>
+                <p>Historical Author</p>
+            </div>
+            <div class="card">
+                <h3>M. Khan</h3>
+                <p>Adventure Novelist</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PUBLIC BOOK UPLOAD -->
+<section id="upload">
+    <div class="container">
+        <h2>Upload Your Book</h2>
+
+        <form id="bookUploadForm" enctype="multipart/form-data">
+
+            <input type="text" id="authorName" placeholder="Author Name" required><br><br>
+
+            <input type="email" id="authorEmail" placeholder="Email Address" required><br><br>
+
+            <input type="text" id="bookTitle" placeholder="Book Title" required><br><br>
+
+            <textarea id="bookDescription" placeholder="Book Description" required></textarea><br><br>
+
+            <label>Select Book Cover</label><br>
+            <input type="file" id="bookCover" accept="image/*" required><br><br>
+
+            <label>Select PDF Book</label><br>
+            <input type="file" id="bookFile" accept=".pdf" required><br><br>
+
+            <button type="submit">Upload Book</button>
+
+        </form>
+
+        <div id="uploadMessage"></div>
+
+    </div>
+</section>
+
+<!-- 7. SERVICES -->
+<section id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+        <p>Editing, Cover Design, Printing, Marketing, and Distribution.</p>
+    </div>
+</section>
+
+<!-- 8. TESTIMONIALS -->
+<section>
+    <div class="container">
+        <h2>Testimonials</h2>
+        <p>"Inkspire made my publishing dream come true!" Ayan khan</p>
+    </div>
+</section>
+
+<!-- 9. BLOG / NEWS -->
+<section>
+    <div class="container">
+        <h2>Latest News</h2>
+        <p>Stay updated with new releases and publishing tips.</p>
+    </div>
+</section>
+
+<!-- 10. SUBMISSION FORM -->
+<section>
+    <div class="container">
+        <h2>Submit Your Manuscript</h2>
+        <form>
+            <input type="text" placeholder="Your Name"><br><br>
+            <input type="email" placeholder="Email"><br><br>
+            <textarea placeholder="Brief Description"></textarea><br><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</section>
+
+<!-- 11. CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: imayankhan777@gmail.com</p>
+        <p>Phone: +91 9837644684</p>
+    </div>
+</section>
+
+<!-- 12. FOOTER -->
+<footer>
+    <p>&copy; 2026 Inkspire Publishing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
